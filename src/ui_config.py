@@ -8,8 +8,8 @@ APP_SUBTITLE = "Sistem Deteksi Dini Risiko Penyakit Tanaman Berbasis Deep Learni
 PAGE_TITLE = "GuardFarm AI — Prediksi Risiko Penyakit Tanaman"
 PAGE_ICON = ":material/shield:"
 
-AUTHOR_NAME = "Nama Anda"
-AUTHOR_NIM = "NIM Anda"
+AUTHOR_NAME = "Zulfikar Muhammad Asagaf"
+AUTHOR_NIM = "202510370110267"
 DATASET_NAME = "Modern Agriculture AI Crop Production (2020–2050)"
 DATASET_URL = "https://www.kaggle.com/datasets/abdulmaliklodhra/ai-powered-agriculture-the-future-crop-production"
 GITHUB_URL = "https://github.com/zulfikarsagaf-arch/guardfarm-ai"
