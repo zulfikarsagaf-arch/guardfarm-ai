@@ -19,7 +19,7 @@ textColor = "#F1F5F9"
 borderColor = "#334155"
 
 [server]
-headless = false
+headless = true
 
 [browser]
 gatherUsageStats = false
