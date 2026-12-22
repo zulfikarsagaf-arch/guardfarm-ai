@@ -1,0 +1,32 @@
+# Python & cache
+*.py[codz]
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# PDM & virtual environment
+.pdm-python
+.pdm-build/
+__pypackages__/
+.venv/
+venv/
+
+# Rahasia & environment lokal (jangan abaikan config.toml!)
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# File sementara & dataset mentah lokal
+src/model/guardfarm_model_2models.zip
+src/data/*.csv
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

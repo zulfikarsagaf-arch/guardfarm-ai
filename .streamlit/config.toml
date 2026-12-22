@@ -1,0 +1,25 @@
+[theme]
+base = "light"
+paddingTop = "1rem"
+paddingBottom = "1.5rem"
+chartCategoricalColors = ["#1D4ED8", "#0EA5E9", "#60A5FA", "#3B82F6", "#1E40AF"]
+
+[theme.light]
+primaryColor = "#1D4ED8"
+backgroundColor = "#F8FAFC"
+secondaryBackgroundColor = "#EFF6FF"
+textColor = "#0F172A"
+borderColor = "#CBD5E1"
+
+[theme.dark]
+primaryColor = "#3B82F6"
+backgroundColor = "#0B1120"
+secondaryBackgroundColor = "#1E293B"
+textColor = "#F1F5F9"
+borderColor = "#334155"
+
+[server]
+headless = false
+
+[browser]
+gatherUsageStats = false
