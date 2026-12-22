@@ -15,7 +15,7 @@ Perubahan tekanan iklim, kelembapan tanah, dan curah hujan berpengaruh besar ter
 
 ## 📊 Sumber & Pembagian Dataset
 
-- **Dataset Utama:** [AI Powered Agriculture: The Future Crop Production (Kaggle)](https://www.kaggle.com/datasets/abdulmaliklodhra/ai-powered-agriculture-the-future-crop-production) oleh `abdulmaliklodhra` (`modern_agriculture_ai_crop_production_2020_2050.csv`).
+- **Dataset Utama:** [AI Powered Agriculture: The Future Crop Production (Kaggle)](https://www.kaggle.com/datasets/abdulmaliklodhra/ai-powered-agriculture-the-future-crop-production) oleh `abdulmaliklodhra` (`src/data/modern_agriculture_ai_crop_production_2020_2050 - Salin.csv`).
 - **Karakteristik Data:** **75.000 baris**, **36 kolom**, **0 duplikat** (data **tabular sintetis/simulasi** cakupan global periode proyeksi 2020–2050).
 - **Penanganan Missing Value:** **14.981** nilai kosong hanya terdapat pada kolom `ai_system_used` (lahan tanpa sistem AI) dan diimputasi menjadi kategori `"None"`, sehingga seluruh 75.000 baris tetap digunakan.
 - **Target Klasifikasi (3 Kelas dari `disease_risk_score`):**
@@ -73,24 +73,26 @@ guardfarm-ai/
 ├── .streamlit/
 │   └── config.toml                # Konfigurasi tema Light/Dark & palet warna biru
 ├── notebooks/
-│   └── train_guardfarm.ipynb      # (Opsional) Notebook Colab training FNN & XGBoost
+│   └── Train.ipynb                # Notebook Colab training FNN & XGBoost
 ├── src/
+│   ├── data/
+│   │   └── modern_agriculture_ai_crop_production_2020_2050 - Salin.csv  # Dataset CSV (~21,4 MiB)
 │   ├── model/
 │   │   ├── fnn_model.pkl          # Bobot model FNN / MLPClassifier (0,14 MB)
-│   │   ├── xgb_model.json         # Bobot model XGBoost (4,91 MB)
+│   │   ├── meta.pkl               # Metadata, metrik evaluasi, kurva & 50 sampel data
 │   │   ├── preprocessor.pkl       # ColumnTransformer (StandardScaler + OneHotEncoder)
-│   │   └── meta.pkl               # Metadata, metrik evaluasi, kurva & 50 sampel data
+│   │   └── xgb_model.json         # Bobot model XGBoost (4,91 MB)
 │   ├── app.py                     # Aplikasi utama dashboard Streamlit
-│   ├── ui_config.py               # Konfigurasi warna, tata letak, label & teks UI
-│   └── test.py                    # Skrip verifikasi model, versi library & inferensi lokal
-├── .gitignore
-├── pdm.lock
-├── pyproject.toml
-├── requirements.txt               # Daftar dependensi untuk Streamlit Community Cloud
-└── README.md                      # Dokumentasi proyek
+│   ├── test.py                    # Skrip verifikasi model, versi library & inferensi lokal
+│   └── ui_config.py               # Konfigurasi warna, tata letak, label & teks UI
+├── .gitignore                     # Daftar file/folder yang diabaikan Git
+├── pdm.lock                       # Lockfile dependensi PDM
+├── pyproject.toml                 # Konfigurasi proyek & dependensi PDM
+├── README.md                      # Dokumentasi proyek
+└── requirements.txt               # Dependensi terpin untuk Streamlit Community Cloud
 ```
 
-*(Catatan: Total ukuran keempat artefak model sekitar **5,06 MB** sehingga tersimpan langsung di repositori tanpa hosting eksternal. Aplikasi `src/app.py` tetap dapat berjalan penuh meskipun file CSV mentah tidak ikut di-upload.)*
+*(Catatan: Total ukuran keempat artefak model sekitar **5,06 MB** sehingga tersimpan langsung di repositori tanpa hosting eksternal. Folder lingkungan lokal seperti `.venv/`, `__pycache__/`, dan `.pdm-python` diabaikan melalui `.gitignore`. Aplikasi `src/app.py` tetap dapat berjalan penuh meskipun file CSV di `src/data/` tidak ikut di-upload.)*
 
 ---
 
